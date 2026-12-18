@@ -1,0 +1,16 @@
+{
+    "name": "I Love Purchasing — AI Purchasing & Reorder Forecasting for Odoo",
+    "summary": "Connect Odoo Inventory & Purchase to ChatGPT, Claude, Microsoft Copilot, or Town alongside a browser purchasing workspace.",
+    "version": "18.0.1.0.0",
+    "category": "Inventory/Purchase",
+    "author": "Lancaster Agentic LLC",
+    "website": "https://ilovepurchasing.com/purchasing/odoo",
+    "license": "LGPL-3",
+    "depends": ["purchase", "stock"],
+    "data": [],
+    "images": ["static/description/banner.png"],
+    "installable": True,
+    "application": False,
+    "price": 0.0,
+    "currency": "USD",
+}
